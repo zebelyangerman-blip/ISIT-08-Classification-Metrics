@@ -1,0 +1,21 @@
+{
+  "project": "Module_07_Metrics",
+  "isolated_archive_extraction": true,
+  "tests_passed": 10,
+  "commands": [
+    {
+      "script": "metrics.py",
+      "exit_code": 0
+    }
+  ],
+  "fresh_kernel": true,
+  "execution_backend": "ipykernel.inprocess",
+  "executed_code_cells": 6,
+  "embedded_png_outputs": 0,
+  "error_outputs": 0,
+  "nbformat_valid": true,
+  "input_files_unchanged": true,
+  "reproduced_result_files": [
+    "results/metrics.json"
+  ]
+}

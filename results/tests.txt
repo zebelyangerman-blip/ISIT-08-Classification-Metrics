@@ -1,0 +1,15 @@
+test_all_wrong (test_metrics.MetricsTests.test_all_wrong) ... ok
+test_exact_answers (test_metrics.MetricsTests.test_exact_answers) ... ok
+test_independent_library_comparison (test_metrics.MetricsTests.test_independent_library_comparison) ... ok
+test_invalid_confusion_counts (test_metrics.MetricsTests.test_invalid_confusion_counts) ... ok
+test_invalid_labels_and_dimensions (test_metrics.MetricsTests.test_invalid_labels_and_dimensions) ... ok
+test_no_positive_class (test_metrics.MetricsTests.test_no_positive_class) ... ok
+test_no_predicted_positives (test_metrics.MetricsTests.test_no_predicted_positives) ... ok
+test_original_confusion_matrix (test_metrics.MetricsTests.test_original_confusion_matrix) ... ok
+test_precision_and_recall_not_interchanged (test_metrics.MetricsTests.test_precision_and_recall_not_interchanged) ... ok
+test_source_table_transcription (test_metrics.MetricsTests.test_source_table_transcription) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.011s
+
+OK
